@@ -11,5 +11,5 @@
 
 ## Предстоящие события
 
-1. [События октября 2026](https://github.com/Fedkin-DevOps/Docs/blob/main/Предстоящие-события/События-Января.md)
-2. [События ноября 2026](https://github.com/Fedkin-DevOps/Docs/blob/main/Предстоящие-события/События-Февраля.md)
+1. [События января 2026](https://github.com/Fedkin-DevOps/Docs/blob/main/Предстоящие-события/События-Января.md)
+2. [События февраля 2026](https://github.com/Fedkin-DevOps/Docs/blob/main/Предстоящие-события/События-Февраля.md)
